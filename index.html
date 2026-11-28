@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ad-free prayer times, Athan reminders, and a Qibla compass. Read the Quran offline with English and Tamil translations, and keep up with daily Azkar and Tasbih.">
-  <meta name="theme-color" content="#f7f5f0">
+  <meta name="description" content="Niyyah Prayer brings offline prayer times, Qibla, the Quran, and daily remembrance together in an ad-free app.">
+  <meta name="theme-color" content="#0b2e24">
   <meta name="page-type" content="software">
   <meta name="site-kind" content="software">
   <meta property="og:title" content="Niyyah Prayer">
-  <meta property="og:description" content="Ad-free prayer times, Qibla, and offline Quran reading in English, Arabic, and Tamil.">
+  <meta property="og:description" content="Offline prayer times, Qibla, and the Quran. Available in English, Arabic, and Tamil.">
   <meta property="og:url" content="https://assassinsher.github.io/niyyah-prayer-site/">
-  <title>Niyyah Prayer — Prayer, Quran &amp; Remembrance</title>
+  <title>Niyyah Prayer · Prayer times, Qibla, and Quran</title>
   <link rel="icon" href="media/niyyah-mark.png" type="image/png">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="media/niyyah-emerald-v1.css">
 </head>
-<body>
+<body class="home">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="./" aria-label="Niyyah Prayer home"><img src="media/niyyah-mark.png" width="45" height="45" alt=""><span>Niyyah Prayer</span></a>
+      <a class="brand" href="./"><img src="media/niyyah-mark.png" width="44" height="44" alt="">Niyyah Prayer</a>
       <nav aria-label="Main"><a href="#features">Features</a><a href="#help">Help</a><a href="privacy.html">Privacy</a></nav>
     </div>
   </header>
@@ -27,41 +27,42 @@
     <section class="hero" aria-labelledby="hero-title" data-enter>
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="hero-title">Prayer times<br>and the Quran</h1>
-          <p>Check prayer times for your city, find the Qibla, and read all 114 surahs offline. Niyyah Prayer is ad-free and requires no account.</p>
+          <img class="hero-mark" src="media/niyyah-mark.png" width="88" height="88" alt="">
+          <h1 id="hero-title">Niyyah Prayer</h1>
+          <p>Check prayer times, find the Qibla, and read all 114 surahs offline. No ads or account required.</p>
           <div class="actions">
-            <a class="button primary" href="#features">Explore features</a>
-            <a class="button secondary" href="#help">Get setup help</a>
+            <a class="button primary" href="#features">Explore the app</a>
+            <a class="button secondary" href="#help">Set up reminders</a>
           </div>
         </div>
-        <div class="scene app-frame" role="region" aria-label="Prayer screen preview" data-visual>
-          <img class="emblem" src="media/niyyah-mark.png" width="704" height="704" alt="">
-          <div class="demo">
-            <fieldset class="theme-choice">
-              <legend>Preview theme</legend>
-              <div class="theme-options">
-                <label><input type="radio" name="preview-theme" value="dark" checked><span>OLED Dark</span></label>
-                <label><input type="radio" name="preview-theme" value="light"><span>Warm Sand</span></label>
-              </div>
-            </fieldset>
-            <div class="preview">
-              <div class="preview-top">
-                <strong>Niyyah Prayer</strong>
-                <span class="preview-location">Dubai · Sample schedule</span>
-              </div>
-              <div class="next-prayer">
-                <span>Next prayer</span>
-                <strong>Maghrib <span aria-hidden="true">·</span> 5:31 PM</strong>
-              </div>
-              <dl class="schedule">
-                <div><dt>Fajr</dt><dd>5:24 AM</dd></div>
-                <div><dt>Sunrise</dt><dd>6:42 AM</dd></div>
-                <div><dt>Dhuhr</dt><dd>12:10 PM</dd></div>
-                <div><dt>Asr</dt><dd>3:11 PM</dd></div>
-                <div class="current"><dt>Maghrib</dt><dd>5:31 PM</dd></div>
-                <div><dt>Isha</dt><dd>6:49 PM</dd></div>
-              </dl>
+
+        <div class="preview-spread" aria-label="App previews with sample data" role="region" data-visual>
+          <div class="prayer-preview app-frame">
+            <div class="preview-heading">
+              <h2>Prayer times</h2>
+              <span>Dubai · Example</span>
             </div>
+            <div class="next-prayer">
+              <span>Next prayer</span>
+              <strong>Maghrib</strong>
+              <time datetime="17:31">5:31 PM</time>
+            </div>
+            <dl class="schedule">
+              <div><dt>Fajr</dt><dd>5:24 AM</dd></div>
+              <div><dt>Sunrise</dt><dd>6:42 AM</dd></div>
+              <div><dt>Dhuhr</dt><dd>12:10 PM</dd></div>
+              <div><dt>Asr</dt><dd>3:11 PM</dd></div>
+              <div class="current"><dt>Maghrib</dt><dd>5:31 PM</dd></div>
+              <div><dt>Isha</dt><dd>6:49 PM</dd></div>
+            </dl>
+          </div>
+          <div class="qibla-preview app-frame">
+            <div class="preview-heading"><h2>Qibla</h2><span>Dubai · Example</span></div>
+            <div class="dial" aria-hidden="true">
+              <span class="north">N</span><span class="east">E</span><span class="south">S</span><span class="west">W</span>
+              <span class="needle"></span>
+            </div>
+            <p class="bearing">258° W</p>
           </div>
         </div>
       </div>
@@ -69,57 +70,39 @@
 
     <section class="features" id="features" aria-labelledby="features-title">
       <div class="wrap features-inner">
-        <h2 id="features-title">Prayer, reading, and remembrance</h2>
+        <h2 id="features-title">What you can do in Niyyah Prayer</h2>
         <div class="feature-grid">
-          <article>
-            <h3>Prayer times &amp; Qibla</h3>
-            <p>Choose a city or use your device location. See what’s next, set Athan reminders for individual prayers, and find the direction of the Kaaba.</p>
-          </article>
-          <article>
-            <h3>Quran reader</h3>
-            <p>Read the Uthmani Quran offline. Show English and Tamil translations together, bookmark an ayah, or download a recitation to listen later.</p>
-          </article>
-          <article>
-            <h3>Hadith library</h3>
-            <p>Browse collections such as Sahih al-Bukhari and Sahih Muslim. Check the languages available for each collection and download an edition to read offline.</p>
-          </article>
-          <article>
-            <h3>Azkar &amp; Tasbih</h3>
-            <p>Follow Azkar for morning, evening, after prayer, and before sleep. Save your Tasbih counts and add your own dhikr.</p>
-          </article>
-          <article>
-            <h3>Hijri calendar</h3>
-            <p>See Hijri and Gregorian dates together, look ahead to Islamic occasions, and adjust the Hijri date for local moon sighting.</p>
-          </article>
-          <article>
-            <h3>Languages &amp; appearance</h3>
-            <p>Use the app in English, Arabic, or Tamil. Choose Warm Sand or OLED Dark, or let Follow Sun switch the theme at Fajr and Maghrib.</p>
-          </article>
+          <article><h3>Prayer times &amp; Qibla</h3><p>Choose a city or use your device location. See what’s next, set Athan reminders for individual prayers, and find the direction of the Kaaba.</p></article>
+          <article><h3>Quran reader</h3><p>Read the Uthmani Quran offline. Show English and Tamil translations together, bookmark an ayah, or download a recitation to listen later.</p></article>
+          <article><h3>Hadith library</h3><p>Browse collections including Sahih al-Bukhari and Sahih Muslim. Download supported editions to read offline. Available languages vary by collection.</p></article>
+          <article><h3>Azkar &amp; Tasbih</h3><p>Follow Azkar for morning, evening, after prayer, and before sleep. Save your Tasbih counts and add your own dhikr.</p></article>
+          <article><h3>Hijri calendar</h3><p>See Hijri and Gregorian dates together, look ahead to Islamic occasions, and adjust the Hijri date for local moon sighting.</p></article>
+          <article><h3>Languages &amp; appearance</h3><p>Use the app in English, Arabic, or Tamil. Choose Warm Sand or OLED Dark, or let Follow Sun switch the theme at Fajr and Maghrib.</p></article>
         </div>
       </div>
     </section>
 
     <section class="help" id="help" aria-labelledby="help-title">
       <div class="wrap help-inner">
-        <div>
+        <div class="help-intro">
           <h2 id="help-title">Setup &amp; help</h2>
           <p>Set up your first Athan reminder and see what you can use offline.</p>
         </div>
         <div class="questions">
-          <details>
-            <summary>How do I set up or test an Athan reminder?</summary>
+          <details open>
+            <summary>How do I test an Athan reminder?</summary>
             <div class="answer">
               <ol>
                 <li>Confirm your prayer city.</li>
                 <li>Turn on the bell beside the prayer you want to hear.</li>
                 <li>Open Settings and tap <strong>Try a reminder</strong>.</li>
               </ol>
-              <p>If it doesn’t arrive, open reminder diagnostics to check notification permissions and timing.</p>
+              <p>If the alert doesn’t arrive, open reminder diagnostics to check your notification permissions and timing options.</p>
             </div>
           </details>
           <details>
             <summary>What works offline?</summary>
-            <div class="answer"><p>With a prayer city saved, you can calculate prayer times and find the Qibla without internet. The Uthmani Quran, its translations, Azkar, Tasbih, and the Hijri calendar are included. Download recitations or a supported Hadith edition while online to use them offline.</p></div>
+            <div class="answer"><p>Save a prayer city to see prayer times and find the Qibla without internet. The Uthmani Quran, its translations, Azkar, Tasbih, and the Hijri calendar are included. Download recitations and supported Hadith editions before going offline.</p></div>
           </details>
           <details>
             <summary>Where is my data stored?</summary>
@@ -131,7 +114,7 @@
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner"><a class="brand" href="./"><img src="media/niyyah-mark.png" width="39" height="39" alt="">Niyyah Prayer</a><a href="privacy.html">Privacy policy</a></div>
+    <div class="wrap footer-inner"><a class="brand" href="./"><img src="media/niyyah-mark.png" width="44" height="44" alt="">Niyyah Prayer</a><a href="privacy.html">Privacy policy</a></div>
   </footer>
 </body>
 </html>
