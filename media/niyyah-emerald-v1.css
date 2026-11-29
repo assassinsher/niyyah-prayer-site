@@ -39,7 +39,15 @@ img { display: block; max-width: 100%; }
 .skip:focus { transform: none; }
 
 .site-header { border-bottom: 1px solid var(--rule); }
-.home .site-header { background: var(--deep); border-color: #315448; }
+.home { --anchor-offset: 4.75rem; }
+.home .site-header {
+  position: sticky;
+  z-index: 1;
+  inset-block-start: 0;
+  background: var(--deep);
+  border-color: #315448;
+}
+.home :is(#main, #features, #help, #alpha) { scroll-margin-block-start: var(--anchor-offset); }
 .header-inner, .footer-inner {
   display: flex;
   align-items: center;
@@ -72,6 +80,7 @@ nav a, .footer-inner > a:last-child {
 nav a { text-decoration: none; }
 nav a:hover { text-decoration: underline; }
 .home .site-header a { color: var(--milk); }
+.home .site-header .brand { color: var(--gold); }
 .hero :focus-visible, .home .site-header :focus-visible { outline-color: var(--gold); }
 
 h1, h2 {
@@ -108,14 +117,27 @@ h2 { font-size: clamp(2.3rem, 4vw, 3.65rem); }
   from { opacity: .7; translate: 0 .8rem; }
   to { opacity: 1; translate: 0; }
 }
-.hero-mark { width: clamp(4.2rem, 7.5vw, 6rem); height: auto; margin: -.8rem auto .25rem; }
-.hero h1 { font-size: clamp(3.5rem, 8.6vw, 6rem); }
-.hero-copy p {
-  max-width: 41ch;
-  margin: 1.05rem auto 0;
+.hero-mark { width: clamp(4.2rem, 7.5vw, 5.5rem); height: auto; margin: -.8rem auto .3rem; }
+.hero h1 { color: var(--gold); font-size: clamp(3.75rem, 11vw, 6rem); line-height: .98; }
+.wordmark-subtitle {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  column-gap: .42em;
+  margin-block-start: .22em;
+  color: #eddbc0;
+  font: 500 .43em/1.22 "Segoe UI", system-ui, sans-serif;
+  letter-spacing: 0;
+}
+.hero-intro {
+  max-inline-size: 52ch;
+  margin: 1.3rem auto 0;
   color: #dfede2;
   font-size: clamp(1rem, 2.2vw, 1.16rem);
+  text-wrap: balance;
 }
+.hero-intro span { display: block; }
+.hero-note { margin-block-start: .65rem; color: #b7d2c3; font-size: .93rem; }
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: .65rem; margin-block-start: 1.5rem; }
 .button {
   display: inline-flex;
@@ -277,7 +299,6 @@ details[open] summary::after { transform: rotate(225deg); }
   .help-inner { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 36rem) {
-  .hero h1 { font-size: clamp(2.75rem, 11vw, 3.5rem); }
   .hero-inner { padding-block-start: 2.5rem; }
   .hero-mark { width: 4.55rem; }
   .preview-spread, .feature-grid { grid-template-columns: minmax(0, 1fr); }
@@ -291,6 +312,9 @@ details[open] summary::after { transform: rotate(225deg); }
   .west { inset-inline-start: .28rem; }
   .needle { width: 1.05rem; height: 2.65rem; }
   .bearing { align-self: start; text-align: start; font-size: 1.46rem; }
+}
+@media (max-width: 25rem) {
+  .home { --anchor-offset: 6.5rem; }
 }
 @media (max-width: 22rem) {
   nav { margin-inline-start: -.2rem; }
