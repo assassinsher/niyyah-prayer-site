@@ -6,6 +6,7 @@
   --muted: #45564c;
   --emerald: #0f6b52;
   --deep: #0b2e24;
+  --splash: #083e2f;
   --milk: #f8f5e9;
   --gold: #e4c783;
   --mint: #dcebe2;
@@ -44,7 +45,7 @@ img { display: block; max-width: 100%; }
   position: sticky;
   z-index: 1;
   inset-block-start: 0;
-  background: var(--deep);
+  background: var(--splash);
   border-color: #315448;
 }
 .home :is(#main, #features, #help, #alpha) { scroll-margin-block-start: var(--anchor-offset); }
@@ -93,45 +94,23 @@ h1, h2 {
 h2 { font-size: clamp(2.3rem, 4vw, 3.65rem); }
 
 .hero {
-  position: relative;
-  isolation: isolate;
-  overflow: hidden;
-  background: var(--deep);
+  background: var(--splash);
   color: var(--milk);
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  z-index: -1;
-  width: min(87rem, 143vw);
-  height: 46rem;
-  inset: 0 auto auto 50%;
-  transform: translateX(-50%);
-  border: 1px solid #75927e32;
-  border-radius: 50% 50% 0 0;
-  background: radial-gradient(ellipse at 50% 38%, #1b4c3b50, transparent 62%);
-}
 .hero-inner { padding-block: clamp(2.6rem, 5vw, 4.75rem) clamp(3rem, 6vw, 5.75rem); }
-.hero-copy { text-align: center; animation: arrive 650ms var(--ease) both; }
-@keyframes arrive {
-  from { opacity: .7; translate: 0 .8rem; }
-  to { opacity: 1; translate: 0; }
-}
-.hero-mark { width: clamp(4.2rem, 7.5vw, 5.5rem); height: auto; margin: -.8rem auto .3rem; }
-.hero h1 { color: var(--gold); font-size: clamp(3.75rem, 11vw, 6rem); line-height: .98; }
-.wordmark-subtitle {
-  display: flex;
-  align-items: baseline;
-  justify-content: center;
-  column-gap: .42em;
-  margin-block-start: .22em;
-  color: #eddbc0;
-  font: 500 .43em/1.22 "Segoe UI", system-ui, sans-serif;
-  letter-spacing: 0;
+.hero-copy { text-align: center; }
+.hero-lockup {
+  width: clamp(10.5rem, 23vw, 12.5rem);
+  height: auto;
+  margin-inline: auto;
+  /* Blend only the empty edges of the approved splash artwork. */
+  mask-image: linear-gradient(to right, transparent, black 7% 93%, transparent),
+    linear-gradient(to bottom, transparent, black 7% 93%, transparent);
+  mask-composite: intersect;
 }
 .hero-intro {
   max-inline-size: 52ch;
-  margin: 1.3rem auto 0;
+  margin: 1.05rem auto 0;
   color: #dfede2;
   font-size: clamp(1rem, 2.2vw, 1.16rem);
   text-wrap: balance;
@@ -300,7 +279,6 @@ details[open] summary::after { transform: rotate(225deg); }
 }
 @media (max-width: 36rem) {
   .hero-inner { padding-block-start: 2.5rem; }
-  .hero-mark { width: 4.55rem; }
   .preview-spread, .feature-grid { grid-template-columns: minmax(0, 1fr); }
   .qibla-preview { grid-template-rows: auto; grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: .75rem; }
   .qibla-preview .preview-heading { align-self: end; display: grid; margin-block-end: .3rem; }
@@ -323,7 +301,6 @@ details[open] summary::after { transform: rotate(225deg); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero-copy { animation: none; }
   .button, summary::after { transition: none; }
   .button:hover, .button:active { translate: none; }
 }
