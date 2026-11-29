@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://assassinsher.github.io/niyyah-prayer-site/">
   <title>Niyyah Prayer · Prayer times, Qibla, and Quran</title>
   <link rel="icon" href="media/niyyah-mark.png" type="image/png">
-  <link rel="stylesheet" href="media/niyyah-emerald-v1.css?v=splash">
+  <link rel="stylesheet" href="media/niyyah-emerald-v1.css?v=transparent-splash">
 </head>
 <body class="home">
   <a class="skip" href="#main">Skip to content</a>
@@ -28,6 +28,15 @@
       <div class="wrap hero-inner">
         <div class="hero-copy">
           <h1 id="hero-title">
+            <svg class="splash-filter" width="0" height="0" aria-hidden="true" focusable="false">
+              <filter id="remove-splash-background" color-interpolation-filters="sRGB">
+                <!-- Keep the artwork colors and make the dark emerald backdrop transparent. -->
+                <feColorMatrix values="1 0 0 0 0
+                                       0 1 0 0 0
+                                       0 0 1 0 0
+                                       8 2.8 0 0 -1.19" />
+              </filter>
+            </svg>
             <img class="hero-lockup" src="media/niyyah-splash.png" width="200" height="255" alt="Niyyah Prayer">
           </h1>
           <p class="hero-intro">

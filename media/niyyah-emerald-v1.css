@@ -99,14 +99,12 @@ h2 { font-size: clamp(2.3rem, 4vw, 3.65rem); }
 }
 .hero-inner { padding-block: clamp(2.6rem, 5vw, 4.75rem) clamp(3rem, 6vw, 5.75rem); }
 .hero-copy { text-align: center; }
+.splash-filter { position: absolute; }
 .hero-lockup {
   width: clamp(10.5rem, 23vw, 12.5rem);
   height: auto;
   margin-inline: auto;
-  /* Blend only the empty edges of the approved splash artwork. */
-  mask-image: linear-gradient(to right, transparent, black 7% 93%, transparent),
-    linear-gradient(to bottom, transparent, black 7% 93%, transparent);
-  mask-composite: intersect;
+  filter: url(#remove-splash-background);
 }
 .hero-intro {
   max-inline-size: 52ch;
