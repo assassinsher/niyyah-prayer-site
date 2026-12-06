@@ -260,7 +260,7 @@ summary::after {
 summary:hover { color: var(--emerald); }
 details[open] summary::after { transform: rotate(225deg); }
 .answer { max-width: 63ch; padding: 0 1.75rem 1.2rem .15rem; }
-.answer ol { margin: 0 0 .75rem; padding-inline-start: 1.35rem; line-height: 1.65; }
+.answer ol, .answer ul { margin: 0 0 .75rem; padding-inline-start: 1.35rem; line-height: 1.65; }
 .answer li + li { margin-block-start: .3rem; }
 
 .site-footer { border-top: 1px solid var(--line); border-bottom: 0; }
