@@ -48,7 +48,7 @@ img { display: block; max-width: 100%; }
   background: var(--splash);
   border-color: #315448;
 }
-.home :is(#main, #features, #help, #alpha) { scroll-margin-block-start: var(--anchor-offset); }
+.home :is(#main, #features, #help, #upcoming) { scroll-margin-block-start: var(--anchor-offset); }
 .header-inner, .footer-inner {
   display: flex;
   align-items: center;
@@ -220,6 +220,13 @@ h2 { font-size: clamp(2.3rem, 4vw, 3.65rem); }
 
 .features, .help, .policy { padding-block: var(--section); }
 .features { background: var(--paper); }
+.release { padding-block: var(--section); }
+.release-meta { margin-block-start: .8rem; font-weight: 600; color: var(--emerald); }
+.release ul { margin: 0; padding-inline-start: 1.15rem; line-height: 1.55; color: var(--muted); }
+.release li { padding-inline-start: .16rem; }
+.release li + li { margin-block-start: .55rem; }
+.release li::marker { color: var(--emerald); }
+.policy p + p { margin-block-start: .75rem; }
 .features h2 { max-width: 17ch; }
 .feature-grid {
   display: grid;
