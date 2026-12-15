@@ -17,7 +17,7 @@
       <use href="#dome" y="-110"/>
       <path d="M0-220V-255M-79-109H79" stroke="currentColor" stroke-width="3"/>
       <circle cy="-232" r="4"/>
-      <path d="M-10-268A11 11 0 1 0 10-268A10 10 0 0 1-10-268Z"/>
+      <path transform="rotate(40 0 -263.42)" d="M-10-268A11 11 0 1 0 10-268A10 10 0 0 1-10-268Z"/>
       <use href="#dome" transform="translate(97 -84) scale(.48)"/>
       <use href="#dome" transform="translate(-97 -84) scale(.48)"/>
       <use href="#dome" transform="translate(141 -51) scale(.37)"/>
