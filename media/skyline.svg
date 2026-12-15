@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#062e2b" width="1600" height="510" viewBox="0 0 1600 510" preserveAspectRatio="none">
+  <defs>
+    <path id="star" d="M0-5 Q.5-.4 4 0 Q.5.4 0 5 Q-.5.4-4 0 Q-.5-.4 0-5" fill="#f6d994"/>
+    <pattern id="windows" width="16" height="36" patternUnits="userSpaceOnUse" y="3">
+      <path d="M4 35V13Q4 8 8 6Q12 8 12 13V35" fill="#ffd490" opacity=".58"/>
+    </pattern>
+    <path id="dome" d="M-75 0C-86-76-26-72 0-114C27-72 86-76 75 0Z"/>
+    <g id="spire">
+      <path d="M-13 0L-10-152L-15-164H-10L-8-229L-13-236V-242H-7L-6-270L0-310L6-270L7-242H13V-236L8-229L10-164H15L10-152L13 0"/>
+      <path stroke="currentColor" stroke-width="2.2" d="M0-308v-15"/>
+      <circle cy="-313" r="2.6"/>
+      <path d="M-5-244v-11Q-5-260-3-260Q-1-260-1-255v11M1-244v-11Q1-260 3-260Q5-260 5-255v11M-7-165v-14H7v14" fill="#f4ca80" opacity=".64"/>
+      <path d="M-14-164h28M-12-242h24" stroke="#f9cf77" opacity=".56" stroke-width="2"/>
+    </g>
+    <g id="masjid">
+      <path d="M-167 0v-55h18v-16h43v-16h29v-23H77v23h29v16h43v16h18V0"/>
+      <use href="#dome" y="-110"/>
+      <path d="M0-223v-28M-79-109H79" stroke="currentColor" stroke-width="3"/>
+      <circle cy="-232" r="4"/>
+      <path d="M6-259a9 9 0 1 1-11-12a8 8 0 0 0 11 12"/>
+      <use href="#dome" transform="translate(97 -84) scale(.48)"/>
+      <use href="#dome" transform="translate(-97 -84) scale(.48)"/>
+      <use href="#dome" transform="translate(141 -51) scale(.37)"/>
+      <use href="#dome" transform="translate(-141 -51) scale(.37)"/>
+      <path fill="url(#windows)" d="M-144-33H144V-5H-144ZM-62-69H62V-41H-62Z" opacity=".6"/>
+      <use href="#spire" x="-178"/>
+      <use href="#spire" x="178"/>
+      <use href="#spire" transform="translate(125 0) scale(.72)"/>
+      <use href="#spire" transform="translate(-125 0) scale(.72)"/>
+    </g>
+    <g id="town">
+      <path d="M0 0v-21h9v-14h30v4h16v13h8v-37h33v31h6v-11h37v-9h8v-4h18v4h11v13h18v8h25v-27h13v-8h22v8h6v18h11v-7h26v15h10v-37h33v43h20V0"/>
+      <path fill="#efc27a" opacity=".65" d="M20-23h3v6h-3zm9 0h3v6h-3zm42-25h4v7h-4zm9 0h4v7h-4zm42 28h3v7h-3zm26-16h3v5h-3zm9 0h3v5h-3zm70 4h4v7h-4zm8 0h4v7h-4zm82-16h4v6h-4zm8 0h4v6h-4z"/>
+    </g>
+  </defs>
+  <path fill="currentColor" opacity=".09" d="M0 244Q110 219 192 258T387 267Q521 235 628 264T893 211Q1062 134 1198 234T1400 210T1600 150V510H0Z"/>
+  <path fill="currentColor" opacity=".17" d="M0 244Q126 296 185 283Q280 263 470 333T835 295Q949 247 1136 308T1457 222Q1539 188 1600 195V510H0Z"/>
+  <g fill="currentColor" opacity=".40">
+    <use href="#masjid" transform="translate(76 401) scale(.54)"/>
+    <use href="#masjid" transform="translate(583 413) scale(.30)"/>
+    <use href="#masjid" transform="translate(1272 376) scale(.55)"/>
+    <use href="#town" x="0" y="418"/><use href="#town" x="360" y="424"/><use href="#town" x="720" y="390"/><use href="#town" x="1080" y="406"/>
+  </g>
+  <g fill="currentColor" opacity=".85">
+    <use href="#masjid" transform="translate(837 442) scale(.82)"/>
+    <use href="#masjid" transform="translate(1474 399) scale(1.07)"/>
+    <use href="#town" x="19" y="452"/><use href="#town" x="377" y="454"/><use href="#town" x="733" y="465"/><use href="#town" x="1060" y="434"/><use href="#town" x="1410" y="420"/>
+    <path d="M0 426Q289 450 590 434T964 431Q1120 403 1311 398T1600 365V510H0Z"/>
+  </g>
+  <path fill="currentColor" d="M0 389Q128 411 274 452T689 466T1102 440Q1261 445 1380 409T1600 340V510H0Z"/>
+</svg>

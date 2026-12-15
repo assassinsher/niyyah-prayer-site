@@ -1,0 +1,17 @@
+Niyyah Prayer personal use license
+
+Copyright 2026 Niyyah Prayer. All rights reserved except as granted below.
+
+You may download, install and run the official Niyyah Prayer Android application
+on your devices free of charge for personal, noncommercial use. You may share
+the official download link with others.
+
+This permission does not include selling, sublicensing, modifying, repackaging,
+mirroring or redistributing the application, or copying or distributing its
+proprietary source code. Contact the rights holder for separate permission.
+This license does not limit any rights you have under applicable law.
+
+These terms apply only to Niyyah Prayer's own software. Third-party software,
+fonts, recordings, translations and other content remain subject to their own
+terms. You can read their notices in Settings under About, Credits & licenses.
+You retain your rights in your own data and imported recordings.
