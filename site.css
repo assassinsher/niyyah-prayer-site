@@ -202,8 +202,6 @@ footer{padding-block:34px}
   :root{scroll-behavior:auto}
   *,*::after,*::before{transition:none!important;animation:none!important}
 }
-.install-link{display:inline-flex;align-items:center;min-height:44px;color:var(--sub);font-size:.88rem}
-.install-link:hover{color:var(--sun)}
 .get{display:inline-flex;align-items:center;gap:12px;text-decoration:none;background:var(--green);color:white;font-weight:600;margin-top:28px;padding:14px 20px;border-radius:12px;transition:background .2s,transform .3s var(--ease)}
 .get:hover{background:#043a31;transform:translateY(-2px)}
 .help code{display:block;overflow-wrap:anywhere;margin-bottom:24px;font-size:.94rem}
@@ -211,7 +209,6 @@ footer{padding-block:34px}
 @media(max-width:760px){
   .intro .facts{display:block}
   .scene{margin-top:-8px}
-  .intro .install-link{font-size:.825rem}
 }
 @media(max-width:374px){.brand{font-size:1.125rem}.brand img{width:47px}}
 .help a[href='LICENSE.txt']{display:inline-flex;align-items:center;min-height:44px}

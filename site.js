@@ -44,8 +44,4 @@ if (homeShot) {
     });
   }
 }
-const install = document.getElementById('install');
-if (install) {
-  document.querySelector('.install-link').addEventListener('click', () => { install.open = true; });
-}
 root.classList.add('ready');
