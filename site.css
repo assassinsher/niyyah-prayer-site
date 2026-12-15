@@ -104,6 +104,9 @@ summary:hover,details[open]>summary,summary svg{color:var(--green)}
 details p,.answer ol{padding:0 20px 26px 0;color:var(--copy)}
 .answer ol{padding-left:1.5em;padding-bottom:14px}
 .release{background:#edf2eb}
+.release h2{line-height:1.16;letter-spacing:-.025em}
+.notes li,.questions p,.policy p{text-wrap:pretty}
+.notes details[open]>summary{padding-bottom:24px}
 .columns{grid-template-columns:36% 55%}
 .columns h2+p{margin-top:18px;color:var(--copy)}
 h3{font-size:1.2rem;font-weight:600;letter-spacing:-.018em;line-height:1.4}
@@ -112,7 +115,7 @@ li{padding-left:.4em}
 li+li{margin-top:10px}
 li::marker{color:var(--green)}
 .notes details h3{font-size:1.045rem}
-.notes summary{font-size:1.045rem}
+.notes summary{font-size:1.045rem;line-height:1.5;text-wrap:pretty}
 footer{padding-block:34px}
 .policy{max-width:740px;padding-block:clamp(56px,7vw,110px)}
 .policy h1{font-size:clamp(3rem,6vw,5rem)}

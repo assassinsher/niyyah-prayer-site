@@ -32,7 +32,7 @@ if (homeShot) {
     homeShot.srcset = route + '.png 3x';
     homeShot.src = route + '-sm.png';
     homeShot.alt = day ? 'Daylight view with Fajr and the Sunnah times in Dubai' :
-      'Evening view with the next prayer, reading progress and Sunnah times';
+      'Evening view with the next prayer, reading progress, and Sunnah times';
     document.querySelector('meta[name="theme-color"]').content = day ? '#f6f5e9' : '#062f2c';
   });
   for (const item of document.querySelectorAll('[data-shot]')) {
