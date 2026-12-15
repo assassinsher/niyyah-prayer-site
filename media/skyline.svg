@@ -15,9 +15,9 @@
     <g id="masjid">
       <path d="M-167 0v-55h18v-16h43v-16h29v-23H77v23h29v16h43v16h18V0"/>
       <use href="#dome" y="-110"/>
-      <path d="M0-223v-28M-79-109H79" stroke="currentColor" stroke-width="3"/>
+      <path d="M0-220V-255M-79-109H79" stroke="currentColor" stroke-width="3"/>
       <circle cy="-232" r="4"/>
-      <path d="M6-259a9 9 0 1 1-11-12a8 8 0 0 0 11 12"/>
+      <path d="M-10-268A11 11 0 1 0 10-268A10 10 0 0 1-10-268Z"/>
       <use href="#dome" transform="translate(97 -84) scale(.48)"/>
       <use href="#dome" transform="translate(-97 -84) scale(.48)"/>
       <use href="#dome" transform="translate(141 -51) scale(.37)"/>
