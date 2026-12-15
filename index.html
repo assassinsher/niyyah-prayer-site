@@ -15,8 +15,8 @@
   <meta property="og:image" content="https://assassinsher.github.io/niyyah-prayer-site/media/niyyah-mark.png">
   <link rel="canonical" href="https://assassinsher.github.io/niyyah-prayer-site/">
   <link rel="icon" href="media/niyyah-mark.png">
-  <link rel="stylesheet" href="site.css?v=095-3">
-  <script defer src="site.js?v=095-2"></script>
+  <link rel="stylesheet" href="site.css?v=095-4">
+  <script defer src="site.js?v=095-4"></script>
 </head>
 <body class="landing">
   <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +51,11 @@
         <div class="scene">
           <div class="moon" aria-hidden="true"></div>
           <div class="phone app-frame">
-            <img class="home-shot" src="media/prayer-sm.png" srcset="media/prayer.png 3x" width="360" height="800" fetchpriority="high" alt="Niyyah Prayer home with the next prayer, reading progress, and Sunnah times">
+            <div class="screens">
+              <span role="status"></span>
+              <img data-shot="prayer" fetchpriority="high" src="media/prayer-sm.png" srcset="media/prayer.png 3x" width="360" height="800" alt="Niyyah Prayer home with the next prayer, reading progress, and Sunnah times">
+              <img data-shot="day" loading="lazy" src="media/day-sm.png" srcset="media/day.png 3x" width="360" height="800" alt="Daylight view with Fajr and the Sunnah times in Dubai" aria-hidden="true">
+            </div>
           </div>
         </div>
       </div>
@@ -60,26 +64,40 @@
       <div class="wrap tour-grid">
         <div class="tour-copy">
           <h2 id="tour-title">Inside Niyyah Prayer</h2>
-          <div class="choices">
-            <details name="screen" data-shot="qibla" data-alt="Qibla compass showing the direction from Dubai" open>
-              <summary><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/></svg>Qibla and prayer times</summary>
-              <p>Choose your city or use your location to find the direction of the Kaaba. Set Athan reminders separately for each prayer.</p>
-            </details>
-            <details name="screen" data-shot="reader" data-alt="Al-Faatiha with its English translation">
-              <summary><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Quran reader</summary>
-              <p>Read all 114 surahs in Uthmani or Indo-Pak script with English and Tamil translations. Bookmark an ayah or open Tafsir al-Jalalayn in Arabic.</p>
-            </details>
-            <details name="screen" data-shot="search" data-alt="English matches for mankind in the Quran">
-              <summary><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Quran search</summary>
-              <p>Search in Arabic, English, or Tamil. Tap a highlighted result to open the ayah in context.</p>
-            </details>
-            <details name="screen" data-shot="hadith" data-alt="Hadith collection list with Arabic and English titles">
-              <summary><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16m4-16v16m4-16v16m4-16 5 16"/></svg>Hadith library</summary>
-              <p>Download editions in Arabic, English, or Tamil. Search by keyword or hadith number, then return to your saved narrations.</p>
-            </details>
+          <div class="choices" role="radiogroup" aria-labelledby="tour-title">
+            <label>
+              <input type="radio" name="screen" value="qibla" aria-labelledby="qibla-name" aria-describedby="qibla-info" checked>
+              <span class="feature-name" id="qibla-name"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m16 8-2.5 5.5L8 16l2.5-5.5Z"/></svg>Prayer &amp; Qibla</span>
+              <span class="feature-info" id="qibla-info">Choose your city or use your location to find the direction of the Kaaba. Set Athan reminders separately for each prayer.</span>
+            </label>
+            <label>
+              <input type="radio" name="screen" value="reader" aria-labelledby="reader-name" aria-describedby="reader-info">
+              <span class="feature-name" id="reader-name"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg>Quran reader</span>
+              <span class="feature-info" id="reader-info">Read all 114 surahs in Uthmani or Indo-Pak script with English and Tamil translations. Bookmark an ayah or open Tafsir al-Jalalayn in Arabic.</span>
+            </label>
+            <label>
+              <input type="radio" name="screen" value="search" aria-labelledby="search-name" aria-describedby="search-info">
+              <span class="feature-name" id="search-name"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>Quran search</span>
+              <span class="feature-info" id="search-info">Search in Arabic, English, or Tamil. Tap a highlighted result to open the ayah in context.</span>
+            </label>
+            <label>
+              <input type="radio" name="screen" value="hadith" aria-labelledby="hadith-name" aria-describedby="hadith-info">
+              <span class="feature-name" id="hadith-name"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v16m4-16v16m4-16v16m4-16 5 16"/></svg>Hadith library</span>
+              <span class="feature-info" id="hadith-info">Download editions in Arabic, English, or Tamil. Search by keyword or hadith number, then return to your saved narrations.</span>
+            </label>
           </div>
         </div>
-        <div class="preview"><div class="phone"><img id="preview" loading="lazy" src="media/qibla-sm.png" srcset="media/qibla.png 3x" width="360" height="800" alt="Qibla compass showing the direction from Dubai"></div></div>
+        <div class="preview">
+          <div class="phone">
+            <div class="screens">
+              <span role="status"></span>
+              <img data-shot="qibla" loading="lazy" src="media/qibla-sm.png" srcset="media/qibla.png 3x" width="360" height="800" alt="Qibla compass showing the direction from Dubai">
+              <img data-shot="reader" loading="lazy" src="media/reader-sm.png" srcset="media/reader.png 3x" width="360" height="800" alt="Al-Faatiha with its English translation" aria-hidden="true">
+              <img data-shot="search" loading="lazy" src="media/search-sm.png" srcset="media/search.png 3x" width="360" height="800" alt="English matches for mankind in the Quran" aria-hidden="true">
+              <img data-shot="hadith" loading="lazy" src="media/hadith-sm.png" srcset="media/hadith.png 3x" width="360" height="800" alt="Hadith collection list with Arabic and English titles" aria-hidden="true">
+            </div>
+          </div>
+        </div>
       </div>
     </section>
     <section class="release" id="upcoming" aria-labelledby="release-title">

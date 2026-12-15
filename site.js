@@ -2,13 +2,12 @@ const root = document.documentElement;
 const menu = document.querySelector('.menu');
 const nav = document.getElementById('navigation');
 const theme = document.querySelector('.theme');
-const homeShot = document.querySelector('.home-shot');
-const preview = document.getElementById('preview');
+const mobile = matchMedia('(max-width: 760px)');
 
 function setMenu(open) {
   nav.classList.toggle('visible', open);
-  if (open) nav.querySelector('a').focus({preventScroll: true});
   menu.setAttribute('aria-expanded', String(open));
+  if (open) nav.querySelector('a').focus({preventScroll: true});
 }
 menu.hidden = false;
 menu.addEventListener('click', () => setMenu(!nav.classList.contains('visible')));
@@ -21,27 +20,59 @@ document.addEventListener('keydown', event => {
     menu.focus();
   }
 });
-matchMedia('(max-width: 760px)').addEventListener?.('change', () => setMenu(false));
+document.addEventListener('focusin', event => {
+  if (!nav.contains(event.target) && !menu.contains(event.target)) setMenu(false);
+});
+mobile.addEventListener?.('change', () => setMenu(false));
 
-if (homeShot) {
+// Keep the previous screenshot visible until the requested one is ready.
+// A slow request must never replace a more recent selection.
+function phonePreview(container) {
+  const images = [...container.querySelectorAll('img')];
+  const status = container.querySelector('[role=status]');
+  let requested;
+  return async function show(shot) {
+    const image = images.find(item => item.dataset.shot === shot);
+    requested = image;
+    if (!image.hasAttribute('aria-hidden') && image.naturalWidth) return;
+    image.loading = 'eager';
+    try {
+      await image.decode();
+    } catch {
+      if (requested !== image) return;
+      // Fall back to the small image if the higher-resolution asset failed.
+      if (!image.naturalWidth && image.srcset) {
+        image.removeAttribute('srcset');
+        return show(shot);
+      }
+    }
+    if (requested !== image) return;
+    const available = image.naturalWidth > 0;
+    status.textContent = available ? '' : 'Preview unavailable';
+    for (const item of images) {
+      if (available && item === image) item.removeAttribute('aria-hidden');
+      else item.setAttribute('aria-hidden', 'true');
+    }
+  };
+}
+
+const choices = document.querySelector('.choices');
+if (choices) {
+  const showFeature = phonePreview(document.querySelector('.preview .screens'));
+  const showHome = phonePreview(document.querySelector('.scene .screens'));
+  function syncFeature() {
+    showFeature(choices.querySelector(':checked').value);
+  }
+  choices.addEventListener('change', syncFeature);
+  // The browser may restore a radio choice on back navigation.
+  window.addEventListener('pageshow', syncFeature);
+  showHome('prayer');
   theme.hidden = false;
   theme.addEventListener('click', () => {
     const day = root.classList.toggle('day');
     theme.setAttribute('aria-label', day ? 'Show evening theme' : 'Show daylight theme');
-    const route = day ? 'media/day' : 'media/prayer';
-    homeShot.srcset = route + '.png 3x';
-    homeShot.src = route + '-sm.png';
-    homeShot.alt = day ? 'Daylight view with Fajr and the Sunnah times in Dubai' :
-      'Evening view with the next prayer, reading progress, and Sunnah times';
-    document.querySelector('meta[name="theme-color"]').content = day ? '#f6f5e9' : '#062f2c';
+    showHome(day ? 'day' : 'prayer');
+    document.querySelector('meta[name="theme-color"]').content = day ? '#f6f5e8' : '#062f2c';
   });
-  for (const item of document.querySelectorAll('[data-shot]')) {
-    item.addEventListener('toggle', () => {
-      if (!item.open) return;
-      preview.alt = item.dataset.alt;
-      preview.srcset = 'media/' + item.dataset.shot + '.png 3x';
-      preview.src = 'media/' + item.dataset.shot + '-sm.png';
-    });
-  }
 }
 root.classList.add('ready');
