@@ -43,10 +43,10 @@
           <h1 id="intro">Prayer times and <br>the Quran, <em>offline.</em></h1>
           <p>Hear the Athan, find the Qibla, and return to the last ayah you read. Use Niyyah Prayer in English, Arabic, or Tamil.</p>
           <div class="actions">
-            <a class="button" href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.9-alpha/Niyyah-Prayer-0.9.9-alpha-build32.apk" download><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Download APK</a>
-            <a class="version" href="#upcoming">0.9.9 Alpha <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
+            <a class="button" href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.10-alpha/Niyyah-Prayer-0.9.10-alpha-build33-arm64.apk" download><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg> Download ARM64 APK</a>
+            <a class="version" href="#upcoming">0.9.10 Alpha <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
           </div>
-          <p class="facts">Android&nbsp;7+ · 87.5&nbsp;MiB · No ads · No sign-up</p>
+          <p class="facts">Android&nbsp;7+ · 35.8&nbsp;MiB · <a href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.10-alpha/Niyyah-Prayer-0.9.10-alpha-build33.apk" download>Universal APK (86.5&nbsp;MiB)</a></p>
         </div>
         <div class="scene">
           <div class="moon" aria-hidden="true"></div>
@@ -103,22 +103,48 @@
     <section class="release" id="upcoming" aria-labelledby="release-title">
       <div class="wrap columns">
         <div>
-          <h2 id="release-title">What’s new in <br>0.9.9&nbsp;Alpha</h2>
-          <p>Android · Build 32 · Public alpha</p>
+          <h2 id="release-title">What’s new in <br>0.9.10&nbsp;Alpha</h2>
+          <p>Android · Build 33 · Public alpha</p>
         </div>
         <div class="notes">
+          <h3>Prayer and performance</h3>
+          <ul>
+            <li>Check notification access, precise timing, battery restrictions and sound together in Settings.</li>
+            <li>Use the built-in Athan when an imported recording is missing. Blocked notifications now clear stale schedule information.</li>
+            <li>Prayer widgets and reminder history follow your 24-hour setting. Monthly PDFs use translated Asr school names.</li>
+            <li>The app loads timezone data alongside preferences, skips unnecessary widget updates and releases Hadith caches in the background.</li>
+          </ul>
+          <h3>Downloads and backups</h3>
+          <ul>
+            <li>Reopen unfinished Quran downloads after a restart. They stay paused until you choose to resume.</li>
+            <li>Pause or resume the queue, retry failed downloads and see remaining size estimates.</li>
+            <li>Review storage by reciter or Hadith collection and repair missing or damaged recitation files.</li>
+            <li>Check a backup without restoring it. Review its date, version and available categories before recovering your data.</li>
+          </ul>
+          <h3>Updates and support</h3>
+          <ul>
+            <li>Open Settings → About to check for a newer Android version. Choose the smaller ARM64 APK or the universal download.</li>
+            <li>Preview a problem report and choose what to share. Platform, language and theme are optional.</li>
+          </ul>
+          <details><summary>0.9.9&nbsp;Alpha · Reminder checks, downloads and backups</summary>
+          <div class="feature-grid">
+          <article>
           <h3>Athan and reminders</h3>
           <ul>
             <li>Schedule a test Athan for 30 seconds later, then lock your Android phone to check the sound and notification.</li>
             <li>See warnings for muted notification channels, low volume and Do Not Disturb.</li>
             <li>Android renews alarms when the app starts and uses the built-in Athan if your imported recording is missing.</li>
           </ul>
+          </article>
+          <article>
           <h3>Offline downloads</h3>
           <ul>
             <li>Queue Quran recitations in Offline Library. Pause, resume, cancel or retry a download without losing completed ayahs.</li>
             <li>Check free space before downloading and resume incomplete recitations to replace damaged files.</li>
             <li>Choose whether to retry interrupted downloads when Wi-Fi returns or clear unfinished files older than seven days.</li>
           </ul>
+          </article>
+          <article>
           <h3>Backups and timetables</h3>
           <ul>
             <li>Choose which personal duas, routines, fasting records and Hajj or Umrah checklists to include in a passphrase-protected backup.</li>
@@ -126,6 +152,9 @@
             <li>See when you last saved a backup and choose a reminder in More after 30 days.</li>
             <li>Export monthly prayer timetables in English, Arabic or Tamil with your phone’s clock format.</li>
           </ul>
+          </article>
+          </div>
+          </details>
           <details><summary>0.9.8&nbsp;Alpha · Reading and personalization</summary>
           <div class="feature-grid">
           <article>
@@ -402,19 +431,19 @@
       <div class="wrap columns">
         <div><h2 id="help-title">App help</h2><p>Free for personal, noncommercial use.</p>
           <p><a href="LICENSE.txt">Read the app license</a></p>
-          <a class="get button" href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.9-alpha/Niyyah-Prayer-0.9.9-alpha-build32.apk" download>Download for Android <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div>
+          <a class="get button" href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.10-alpha/Niyyah-Prayer-0.9.10-alpha-build33.apk" download>Universal APK <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg></a></div>
         <div class="questions">
           <details open id="install">
             <summary>How do I install the Android APK?</summary>
             <div class="answer">
-              <p>Download the APK on your Android phone, open the file, and follow the installation prompts.</p>
+              <p>Choose the smaller <a href="https://github.com/assassinsher/niyyah-prayer-site/releases/download/v0.9.10-alpha/Niyyah-Prayer-0.9.10-alpha-build33-arm64.apk" download>ARM64 APK (35.8&nbsp;MiB)</a> for a 64-bit ARM phone. If you are unsure, use the universal APK. Open the file and follow the installation prompts. You can install either compatible build over the previous official release.</p>
               <p>Share the <a href="./">official download page</a> so others receive the current version.</p>
             </div>
           </details>
           <details>
             <summary>How can I verify the download?</summary>
-            <p>Compare your file’s SHA-256 checksum with the one below or check the <a href="https://github.com/assassinsher/niyyah-prayer-site/releases/tag/v0.9.9-alpha">GitHub release</a>.</p>
-            <code>73ae6f47ef153132053041d5df551fe21014f6a25aa88b0d49895fe429a8bac7</code>
+            <p>Compare your file’s SHA-256 checksum with the value for your APK or check the <a href="https://github.com/assassinsher/niyyah-prayer-site/releases/tag/v0.9.10-alpha">GitHub release</a>.</p>
+            <strong>ARM64</strong><code>138b85e73411378536e901f763b0e221cd4fa2b6548cf9b3c899fb702594a938</code><strong>Universal</strong><code>1500c5e719cef8e0df5c72fd9494d85757e8e0e75017e2baddd0c7d3040230b3</code>
           </details>
           <details>
             <summary>How do I test an Athan reminder?</summary>
