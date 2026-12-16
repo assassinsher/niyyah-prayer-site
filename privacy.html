@@ -46,7 +46,7 @@
         <p>When you import an audio file, Niyyah Prayer saves a private copy on your device. The app never uploads or shares the recording, and it excludes the copy from app backups. Removing the copy leaves your original file untouched.</p>
       </section>
       <section><h2>Search, personal entries, and widgets</h2>
-        <p>Library searches run on your device. Personal duas, daily routines, fasting records, and pilgrimage checklists stay on the device.</p>
+        <p>Library searches run on your device. Personal duas, daily routines, fasting records, and pilgrimage checklists are stored locally unless you include them in a protected backup.</p>
         <p>Android widgets hide your last ayah and Tasbih count by default. If you choose to show them, anyone who sees the widget can see that progress. Widgets never show custom Tasbih phrases.</p>
       </section>
       <section><h2>Recitation and maps</h2>
@@ -60,7 +60,8 @@
       <section><h2>Backups and deletion</h2>
         <p>You choose where to save or share a backup. It can contain saved locations, mosque profiles, settings, bookmarks, notes, favorites, folders, tags, reading progress, and worship history. Anyone with a plain JSON file can read it. A protected export encrypts the file with your passphrase. The app cannot recover a lost passphrase.</p>
         <p>Starting with version 0.9.1&nbsp;Alpha, both backup formats exclude custom Tasbih phrases and counts unless you choose to include them when exporting. Older backups may already contain them.</p>
-        <p>Both export formats exclude daily routines, personal duas, fasting records, pilgrimage checklists, and offline media.</p>
+        <p>Starting with 0.9.9&nbsp;Alpha, only a passphrase-protected backup can include personal duas, daily routines, fasting records, or Hajj and Umrah checklists. You choose each category separately for each export. Both formats exclude downloads and imported recordings.</p>
+        <p>The last confirmed save date is stored locally. An optional reminder appears in More after 30 days without a confirmed save. Sharing a backup does not confirm a save.</p>
         <p>Manage downloads in the Offline Library. To remove app data, clear it in system settings or uninstall the app. Delete exported copies separately wherever you saved or shared them.</p>
       </section>
   </main>
